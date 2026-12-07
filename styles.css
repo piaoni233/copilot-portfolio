@@ -193,7 +193,7 @@ h2 { margin-bottom: 0; font-size: clamp(37px, 5vw, 56px); line-height: 1.14; fon
   .theme-toggle { width: 32px; height: 32px; }
   h1 { font-size: 52px; }
   .hero { padding-top: 66px; padding-bottom: 75px; }
-  .hero-art { right: -75px; width: 220px; }
+  .hero-art { right: 0; width: 220px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 19px; }
   .projects-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
   .filter-row { gap: 6px; margin-top: 30px; }
